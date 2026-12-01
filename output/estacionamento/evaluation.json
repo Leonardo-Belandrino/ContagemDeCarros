@@ -1,0 +1,270 @@
+{
+ "tolerance_s": 2.0,
+ "true_positives": 30,
+ "false_positives": 0,
+ "missed": 0,
+ "precision": 1.0,
+ "recall": 1.0,
+ "per_gate": {
+  "direita:in": {
+   "truth": 10,
+   "system": 10
+  },
+  "direita:out": {
+   "truth": 0,
+   "system": 0
+  },
+  "esquerda:in": {
+   "truth": 2,
+   "system": 2
+  },
+  "esquerda:out": {
+   "truth": 18,
+   "system": 18
+  }
+ },
+ "matches": [
+  {
+   "system_t": 1.5,
+   "truth_t": 1.5,
+   "gate": "direita",
+   "direction": "in",
+   "track_id": 37,
+   "dt": 0.0
+  },
+  {
+   "system_t": 2.7,
+   "truth_t": 2.7,
+   "gate": "esquerda",
+   "direction": "in",
+   "track_id": 54,
+   "dt": 0.0
+  },
+  {
+   "system_t": 8.4,
+   "truth_t": 8.4,
+   "gate": "esquerda",
+   "direction": "out",
+   "track_id": 4,
+   "dt": 0.0
+  },
+  {
+   "system_t": 12.1,
+   "truth_t": 12.1,
+   "gate": "esquerda",
+   "direction": "in",
+   "track_id": 85,
+   "dt": 0.0
+  },
+  {
+   "system_t": 12.4,
+   "truth_t": 12.4,
+   "gate": "esquerda",
+   "direction": "out",
+   "track_id": 148,
+   "dt": 0.0
+  },
+  {
+   "system_t": 14.0,
+   "truth_t": 14.0,
+   "gate": "esquerda",
+   "direction": "out",
+   "track_id": 157,
+   "dt": 0.0
+  },
+  {
+   "system_t": 17.8,
+   "truth_t": 17.8,
+   "gate": "esquerda",
+   "direction": "out",
+   "track_id": 180,
+   "dt": 0.0
+  },
+  {
+   "system_t": 21.367,
+   "truth_t": 21.4,
+   "gate": "esquerda",
+   "direction": "out",
+   "track_id": 194,
+   "dt": 0.03
+  },
+  {
+   "system_t": 23.133,
+   "truth_t": 23.1,
+   "gate": "direita",
+   "direction": "in",
+   "track_id": 555,
+   "dt": 0.03
+  },
+  {
+   "system_t": 6.267,
+   "truth_t": 6.3,
+   "gate": "direita",
+   "direction": "in",
+   "track_id": 167,
+   "dt": 0.03
+  },
+  {
+   "system_t": 13.167,
+   "truth_t": 13.2,
+   "gate": "esquerda",
+   "direction": "out",
+   "track_id": 154,
+   "dt": 0.03
+  },
+  {
+   "system_t": 16.733,
+   "truth_t": 16.7,
+   "gate": "esquerda",
+   "direction": "out",
+   "track_id": 117,
+   "dt": 0.03
+  },
+  {
+   "system_t": 23.233,
+   "truth_t": 23.2,
+   "gate": "esquerda",
+   "direction": "out",
+   "track_id": 199,
+   "dt": 0.03
+  },
+  {
+   "system_t": 4.133,
+   "truth_t": 4.2,
+   "gate": "direita",
+   "direction": "in",
+   "track_id": 112,
+   "dt": 0.07
+  },
+  {
+   "system_t": 9.267,
+   "truth_t": 9.2,
+   "gate": "esquerda",
+   "direction": "out",
+   "track_id": 106,
+   "dt": 0.07
+  },
+  {
+   "system_t": 10.367,
+   "truth_t": 10.3,
+   "gate": "esquerda",
+   "direction": "out",
+   "track_id": 52,
+   "dt": 0.07
+  },
+  {
+   "system_t": 10.467,
+   "truth_t": 10.4,
+   "gate": "direita",
+   "direction": "in",
+   "track_id": 242,
+   "dt": 0.07
+  },
+  {
+   "system_t": 18.667,
+   "truth_t": 18.6,
+   "gate": "direita",
+   "direction": "in",
+   "track_id": 413,
+   "dt": 0.07
+  },
+  {
+   "system_t": 5.0,
+   "truth_t": 4.9,
+   "gate": "esquerda",
+   "direction": "out",
+   "track_id": 12,
+   "dt": 0.1
+  },
+  {
+   "system_t": 5.4,
+   "truth_t": 5.3,
+   "gate": "direita",
+   "direction": "in",
+   "track_id": 98,
+   "dt": 0.1
+  },
+  {
+   "system_t": 14.8,
+   "truth_t": 14.7,
+   "gate": "esquerda",
+   "direction": "out",
+   "track_id": 165,
+   "dt": 0.1
+  },
+  {
+   "system_t": 20.5,
+   "truth_t": 20.4,
+   "gate": "esquerda",
+   "direction": "out",
+   "track_id": 184,
+   "dt": 0.1
+  },
+  {
+   "system_t": 11.667,
+   "truth_t": 11.8,
+   "gate": "esquerda",
+   "direction": "out",
+   "track_id": 137,
+   "dt": 0.13
+  },
+  {
+   "system_t": 19.033,
+   "truth_t": 18.9,
+   "gate": "esquerda",
+   "direction": "out",
+   "track_id": 16,
+   "dt": 0.13
+  },
+  {
+   "system_t": 7.067,
+   "truth_t": 6.9,
+   "gate": "esquerda",
+   "direction": "out",
+   "track_id": 41,
+   "dt": 0.17
+  },
+  {
+   "system_t": 8.467,
+   "truth_t": 8.3,
+   "gate": "direita",
+   "direction": "in",
+   "track_id": 200,
+   "dt": 0.17
+  },
+  {
+   "system_t": 17.433,
+   "truth_t": 17.6,
+   "gate": "direita",
+   "direction": "in",
+   "track_id": 396,
+   "dt": 0.17
+  },
+  {
+   "system_t": 20.4,
+   "truth_t": 20.2,
+   "gate": "direita",
+   "direction": "in",
+   "track_id": 428,
+   "dt": 0.2
+  },
+  {
+   "system_t": 15.933,
+   "truth_t": 15.7,
+   "gate": "esquerda",
+   "direction": "out",
+   "track_id": 171,
+   "dt": 0.23
+  },
+  {
+   "system_t": 2.133,
+   "truth_t": 2.4,
+   "gate": "esquerda",
+   "direction": "out",
+   "track_id": 24,
+   "dt": 0.27
+  }
+ ],
+ "false_positive_events": [],
+ "missed_events": []
+}

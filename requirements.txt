@@ -1,0 +1,10 @@
+# PyTorch com CUDA (GPU NVIDIA). Sem GPU, troque o índice por https://download.pytorch.org/whl/cpu
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch
+torchvision
+ultralytics>=8.3
+opencv-python
+imageio-ffmpeg
+lap
+pyyaml
+pytest

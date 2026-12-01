@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# pesos baixados automaticamente pelo Ultralytics
+*.pt
+# vídeos de entrada não vão para o repositório
+data/*.mp4
+# configuração local do editor/assistente
+.claude/

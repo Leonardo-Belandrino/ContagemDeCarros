@@ -1,0 +1,41 @@
+# Cena: estacionamento filmado por drone (14285940, 1920x1080, 30 fps).
+# Coordenadas em pixels do PRIMEIRO quadro (docs/quadro_referencia.jpg).
+# Para um vídeo novo: `python -m contador draw <video>` gera o bloco `gates`.
+name: estacionamento
+video: ../data/estacionamento_drone.mp4
+groundtruth: ../groundtruth/estacionamento.json
+
+stabilize: true           # compensa a deriva do drone (ORB + RANSAC contra o 1o quadro)
+stabilize_every: 3        # recalcula a cada 3 quadros; a deriva é lenta
+
+detector:
+  model: yolo11m.pt        # baixado automaticamente na 1a execução
+  window: 480              # janela do chão (px) analisada em volta de cada portal...
+  imgsz: 960               # ...ampliada 2x antes de entrar na rede
+  conf: 0.25
+  classes: [2, 3, 5, 7]    # carro, moto, ônibus, caminhão (COCO)
+  tracker: bytetrack.yaml
+
+counting:
+  margin: 6                # zona morta em volta da linha (px)
+  min_frames: 3            # quadros firmes de cada lado para valer
+  min_motion: 25           # px; só para desenho (esconde estacionados, mesmo os meio cobertos por árvore)
+  link_band: 30            # trilha fragmentada: ID novo nascido perto do portal...
+  link_radius: 40          # ...herda o estado de um ID visto a até 40 px...
+  link_gap: 15             # ...nos últimos 15 quadros (0,5 s)
+
+gates:
+  - id: esquerda
+    name: Entrada esquerda (2 pistas)
+    # na linha tracejada de "dê a preferência" da boca, entre as duas sebes
+    line: [[634, 262], [790, 262]]
+    inside: [700, 340]
+    allow: [in, out]
+    color: [0, 200, 255]     # BGR (laranja)
+  - id: direita
+    name: Entrada direita (só entrada)
+    # boca da pista "NO EXIT", entre a sebe da esquerda e os carros estacionados
+    line: [[1526, 234], [1612, 234]]
+    inside: [1575, 300]
+    allow: [in]
+    color: [255, 160, 40]    # BGR (azul)

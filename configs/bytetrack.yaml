@@ -1,0 +1,9 @@
+# ByteTrack ajustado para vista aérea: carros pequenos, oclusão por árvores e sombras.
+# track_buffer maior que o padrão (30) para não trocar o ID de quem some atrás de uma árvore.
+tracker_type: bytetrack
+track_high_thresh: 0.25
+track_low_thresh: 0.1
+new_track_thresh: 0.3
+track_buffer: 60
+match_thresh: 0.8
+fuse_score: True

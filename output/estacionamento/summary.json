@@ -1,0 +1,82 @@
+{
+ "scene": "estacionamento",
+ "video": {
+  "path": "E:\\Projeto_Visao_Computacional\\data\\estacionamento_drone.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "frames": 717,
+  "duration_s": 23.9
+ },
+ "gates": [
+  {
+   "id": "esquerda",
+   "name": "Entrada esquerda (2 pistas)",
+   "allow": [
+    "in",
+    "out"
+   ],
+   "line": [
+    [
+     634,
+     262
+    ],
+    [
+     790,
+     262
+    ]
+   ],
+   "color_rgb": [
+    255,
+    200,
+    0
+   ],
+   "in": 2,
+   "out": 18,
+   "invalid": 0
+  },
+  {
+   "id": "direita",
+   "name": "Entrada direita (só entrada)",
+   "allow": [
+    "in"
+   ],
+   "line": [
+    [
+     1526,
+     234
+    ],
+    [
+     1612,
+     234
+    ]
+   ],
+   "color_rgb": [
+    40,
+    160,
+    255
+   ],
+   "in": 10,
+   "out": 0,
+   "invalid": 0
+  }
+ ],
+ "totals": {
+  "in": 12,
+  "out": 18,
+  "invalid": 0
+ },
+ "stabilization": {
+  "enabled": true,
+  "max_shift_px": 13.9
+ },
+ "processing": {
+  "seconds": 84.7,
+  "fps": 8.5,
+  "model": "yolo11m.pt",
+  "imgsz": 960,
+  "window": 480,
+  "conf": 0.25
+ },
+ "has_video": true
+}

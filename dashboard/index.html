@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contador de veículos · painel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>Contador de veículos</h1>
+    <p class="sub">Entradas de estacionamento · YOLO + ByteTrack + portais de contagem</p>
+  </div>
+  <label class="run">Execução <select id="run"></select></label>
+</header>
+
+<section id="meta" class="chips"></section>
+
+<main>
+  <section class="card video-card">
+    <video id="video" controls muted playsinline></video>
+    <div id="novideo" class="empty" hidden>Vídeo anotado não gerado (rodou com <code>--no-video</code>).</div>
+    <div class="timeline" id="timeline" title="Clique para ir até o instante">
+      <div class="lanes" id="lanes"></div>
+      <div class="playhead" id="playhead"></div>
+    </div>
+    <svg id="chart" class="chart" viewBox="0 0 800 160" preserveAspectRatio="none" aria-label="Acumulado de entradas e saídas"></svg>
+    <div class="legend" id="legend"></div>
+  </section>
+
+  <aside>
+    <div id="kpis" class="kpis"></div>
+    <section class="card">
+      <h2>Eventos <span class="muted" id="evcount"></span></h2>
+      <ol id="events" class="events"></ol>
+    </section>
+  </aside>
+</main>
+
+<section class="card" id="evalcard" hidden>
+  <h2>Validação contra contagem manual</h2>
+  <div id="eval"></div>
+</section>
+
+<footer>Os números ao vivo acompanham o vídeo; o total final fica ao lado, em cinza.</footer>
+<script src="app.js"></script>
+</body>
+</html>
